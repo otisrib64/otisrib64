@@ -10,9 +10,9 @@ I'm Otávio "Otis" Ribeiro. I keep live productions on air: switching, routing, 
 
 ### [broadcast-multiencoder](https://github.com/otisrib64/broadcast-multiencoder)
 
-A live encoder that stays on air when the input, the network, or a destination fails. SRT in, SRT and RTMP out, up to 64 audio channels. Built with Rust, GStreamer, and NVENC.
+Software built with AI, in pursuit of an encoder that is more robust than OBS and vMix, and much more versatile. It takes advantage of the Linux ecosystem, adds a few extra tools, and is based on GStreamer and Rust.
 
-It passed 8 hours with 48 injected failures and 0 dropped frames. It is a pre-release and has not been on air yet, so **testers and criticism are welcome**.
+That is the goal, not where it is today: it is a pre-release and has not been on air yet. **I'm counting on the community's support to contribute and improve the project.**
 
 ## 🟢 On preview
 
