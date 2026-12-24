@@ -24,7 +24,7 @@ A physical one-button USB keyboard for Dream Catcher, on an ESP32-S3.
 
 | Tool | What it does |
 |---|---|
-| [ATEM XML Studio](https://atem-xml-studio.vercel.app) | Edits Blackmagic ATEM XML profiles and macros. |
+| [ATEM XML Studio](https://atem-xml-studio.vercel.app) | Edits Blackmagic ATEM XML profiles and macros.<br><sub>An early concept of a macro editor for Blackmagic ATEM switchers, far from finished. It probably won't evolve much from here, since Blackmagic has just announced its own ATEM Macro Editor.</sub> |
 | [ATEM Mapping Lab](https://otisrib.com.br/tecnologias/crosspoint-blackmagic.html) | Maps audio on ATEM switchers. |
 
 ## Selected work
