@@ -41,3 +41,4 @@ Produções em que fiz parte da equipe técnica e de broadcast:
 | **Áudio** | Dante (certificação Level 1), MADI, Yamaha DM7 e QL5, Allen & Heath SQ7 |
 | **Controle** | Bitfocus Companion, Stream Deck, ESP32, TCP, HTTP, OSC |
 | **Código** | Rust, TypeScript, C++, GStreamer, FFmpeg, Docker, Claude Code, Codex |
+| **Patch** | [Patch Etiquetas](https://otisrib.com.br/tecnologias/patch/), meu gerador de etiquetas de patch panel em escala real |
