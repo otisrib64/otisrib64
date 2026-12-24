@@ -16,10 +16,9 @@ Passou 8 horas com 48 falhas injetadas e 0 quadros perdidos. É um pré-lançame
 
 ## 🟢 No preview
 
-| Projeto | O que faz |
-|---|---|
-| [companion-module-aja-fs](https://github.com/otisrib64/companion-module-aja-fs/tree/feat/full-device-support) | Fork do módulo do Bitfocus Companion que amplia o controle dos AJA FS2, FS4 e FS-HDR. Testado só em simulador, ainda não em equipamento real. |
-| [dreamcatcher-ia-botao-ctrl-m](https://github.com/otisrib64/dreamcatcher-ia-botao-ctrl-m) | Um teclado USB físico de um botão para o Dream Catcher, com ESP32-S3. |
+### [dreamcatcher-ia-botao-ctrl-m](https://github.com/otisrib64/dreamcatcher-ia-botao-ctrl-m)
+
+Um teclado USB físico de um botão para o Dream Catcher, com ESP32-S3.
 
 ## Para abrir no navegador
 
@@ -27,7 +26,6 @@ Passou 8 horas com 48 falhas injetadas e 0 quadros perdidos. É um pré-lançame
 |---|---|
 | [ATEM XML Studio](https://atem-xml-studio.vercel.app) | Edita perfis XML e macros dos Blackmagic ATEM. |
 | [ATEM Mapping Lab](https://otisrib.com.br/tecnologias/crosspoint-blackmagic.html) | Mapeia o áudio dos switchers ATEM. |
-| [Patch etiquetas](https://patch-etiquetas.vercel.app) | Gera etiquetas em PDF, em escala real, para patch panels de vídeo e áudio. |
 
 ## Trabalhos selecionados
 
