@@ -10,7 +10,7 @@ Sou Otávio "Otis" Ribeiro. Mantenho produções ao vivo no ar: corte, roteament
 
 ### [broadcast-multiencoder](https://github.com/otisrib64/broadcast-multiencoder)
 
-Software desenvolvido com IA, em busca de criar um encoder mais robusto do que o OBS e o vMix, e muito mais versátil. Ele aproveita o ecossistema Linux, traz algumas ferramentas a mais e é baseado em GStreamer e Rust.
+Um encoder ao vivo de código aberto, em busca de ser mais robusto do que o OBS e o vMix, e muito mais versátil. Ele aproveita o ecossistema Linux, traz algumas ferramentas a mais e é baseado em GStreamer e Rust.
 
 Esse é o objetivo, não o estado atual: é uma versão de pré-lançamento e ainda não foi ao ar. **Conto com todo o apoio da comunidade para contribuir e melhorar o projeto.**
 
